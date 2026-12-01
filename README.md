@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0219-contains-duplicate-ii](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0283-move-zeroes/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/2404-most-frequent-even-element/) | Easy |
 ## Bit Manipulation
@@ -58,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0066-plus-one](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0066-plus-one/) | Easy |
 | [0268-missing-number](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0412-fizz-buzz/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
