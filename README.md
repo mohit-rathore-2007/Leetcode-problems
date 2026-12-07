@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0219-contains-duplicate-ii](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0283-move-zeroes/) | Easy |
+| [0414-third-maximum-number](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0414-third-maximum-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1470-shuffle-the-array](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -75,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0217-contains-duplicate](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0268-missing-number/) | Easy |
+| [0414-third-maximum-number](https://github.com/mohit-rathore-2007/Leetcode-problems/tree/main/0414-third-maximum-number/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
